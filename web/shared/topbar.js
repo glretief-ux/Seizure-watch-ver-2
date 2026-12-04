@@ -5,7 +5,7 @@
   var pages = [['dashboard', 'Dashboard', ''], ['board', 'Board', 'board/'], ['motion', 'Motion', 'motion/'],
     ['lite', 'Lite', 'lite/'], ['bulletin', 'Bulletin', 'bulletin.html'], ['newsletter', 'Newsletter', 'newsletter.html'],
     ['reports', 'Reports', 'reports/']];
-  var h = '<div class="swbar-in"><a class="swbrand" href="' + base + '"><img src="' + base + 'shared/logo.png" alt="AIRCOP - Container Control Programme">' +
+  var h = '<div class="swbar-in"><a class="swbrand" href="' + base + '"><img src="' + base + 'shared/logo.png" alt="Retief Sentinel - Gert Retief Consultancy">' +
     '<span><b>Seizure Watch</b><small>Open-source seizure intelligence</small></span></a><nav class="swpages">';
   pages.forEach(function (p) { h += '<a href="' + base + p[2] + '"' + (p[0] === active ? ' class="on"' : '') + '>' + p[1] + '</a>'; });
   h += '</nav><details class="swdl"><summary>Downloads &#9662;</summary><div><a href="' + base + 'events.csv">Events (CSV)</a>' +
