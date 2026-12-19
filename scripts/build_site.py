@@ -117,7 +117,7 @@ def main():
     copytree(os.path.join(WEB, "assets"), os.path.join(SITE, "assets"))
     copytree(os.path.join(WEB, "vendor"), os.path.join(SITE, "vendor"))
     copytree(os.path.join(WEB, "lite"), os.path.join(SITE, "lite"))
-    copy(os.path.join(ROOT, "assets", "pccp", "pccp-logo-banner.jpg"), os.path.join(SITE, "assets", "pccp-logo-banner.jpg"))
+    copy(os.path.join(ROOT, "assets", "sentinel", "sentinel-banner.jpg"), os.path.join(SITE, "assets", "sentinel-banner.jpg"))
     D, geo = load_dashboard_data()
     B = build_board(D, geo)
     build_motion(B)
